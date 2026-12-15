@@ -6,7 +6,7 @@
     "id": 92769,
     "name": "AsphaltWolves",
     "url": "https://truckersmp.com/vtc/92769",
-    "driverCount": 2
+    "driverCount": 3
   },
   "members": [
     {
@@ -24,6 +24,14 @@
       "joinDate": "2026-11-09 20:55:51",
       "steamId": 76561199101141884,
       "truckersmpId": 552156
+    },
+    {
+      "id": 556177,
+      "username": "MasterDietn [GER]",
+      "role": "Fahrer",
+      "joinDate": "2026-12-14 19:25:40",
+      "steamId": 76561198000954978,
+      "truckersmpId": 556177
     }
   ],
   "news": [
@@ -64,7 +72,7 @@
     }
   ],
   "events": [],
-  "updatedAt": "2026-12-14T17:46:08.863111+00:00",
+  "updatedAt": "2026-12-15T13:34:15.378829+00:00",
   "diagnostics": {
     "vtc": true,
     "members": true,
